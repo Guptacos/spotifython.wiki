@@ -23,4 +23,4 @@ t = Track(track_id)
 u.has_saved(t)
 ```
 
-You can find more examples of messy client code and how our library proposes fixing it (here)[https://github.com/Guptacos/spotifython/wiki/Broken-code-examples].
+You can find more examples of messy client code and how our library proposes fixing it [here](https://github.com/Guptacos/spotifython/wiki/Broken-code-examples).
