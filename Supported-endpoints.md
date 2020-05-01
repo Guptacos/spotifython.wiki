@@ -2,6 +2,7 @@ This library does not currently support all endpoints provided by Spotify's REST
 
 You can find unsupported endpoints [here](https://github.com/Guptacos/spotifython/wiki/Unsupported-endpoints).
 ### Spotifython general object
+This object is the first point of interaction between the api's user and the library. It is how user's can authenticate, reauthenticate, search, and get instances of the other objects in the library.
 
 | Method | Endpoint                                        | Description                |
 |--------|-------------------------------------------------|----------------------------|
@@ -35,7 +36,6 @@ You can find unsupported endpoints [here](https://github.com/Guptacos/spotifytho
 | Method | Endpoint                                        | Description                                    |
 |--------|-------------------------------------------------|------------------------------------------------|
 | `POST` | `/v1/users/{user_id}/playlists`                 | Create a Playlist                              |
-| `GET`  | `/v1/me/playlists`                              | Get a List of Current User's Playlists         |
 | `GET`  | `/v1/users/{user_id}/playlists`                 | Get a List of a User's Playlists               |
 |`DELETE`| `/v1/me/following`                              | Unfollow Artists or Users                      |
 |`DELETE`| `/v1/playlists/{playlist_id}/followers`         | Unfollow a Playlist                            |
@@ -55,7 +55,8 @@ You can find unsupported endpoints [here](https://github.com/Guptacos/spotifytho
 | `GET`  | `/v1/me/player/recently-played`                 | Get the Current User's Recently Played Tracks  |
 | `GET`  | `/v1/me/top/{type}`                             | Get User's Top Artists and Tracks              |
 
-#### Player (belongs only to `me` user)
+#### Player
+Belongs only to `me` user, i.e. the person who authenticated the current token. Used to access information about and control the user's playback.
 
 | Method | Endpoint                                        | Description                                                  |
 |--------|-------------------------------------------------|--------------------------------------------------------------|
@@ -93,6 +94,7 @@ You can find unsupported endpoints [here](https://github.com/Guptacos/spotifytho
 | `GET`  | `/v1/audio-analysis/{id}`                       | Get Audio Analysis for a Track        |
 | `GET`  | `/v1/audio-features/{id}`                       | Get Audio Features for a Track        |
 | `GET`  | `/v1/audio-features`                            | Get Audio Features for Several Tracks |
+
 ### Notes
 
 - The top level contructor will take in an optional timeout field, which will be
