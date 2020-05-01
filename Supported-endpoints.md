@@ -100,24 +100,21 @@ Belongs only to `me` user, i.e. the person who authenticated the current token. 
 - The top level contructor will take in an optional timeout field, which will be
   passed into all object constructors. This will be used when making calls to
   the Spotify REST api.
-- REST APIs will use an optional timeout field, which are passed into the object constructor. The default will be propagated
 - __Search result__ object contains getter methods for a result from searching.
-- __Artist__ object contains albums and playlists.
-- __Album__ object contains tracks.
+- __Artist__ object contains album(s) and playlists (TODO: can artists have playlists?).
+- __Album__ object contains artist(s) and track(s).
 - __User__ object contains playlists (also player and some other things).
 - __Playlist__ object contains tracks.
-- __Track__ object contains thangz. __This is a base object.__
+- __Track__ is a __base object,__ meaning it is at our lowest level of abstraction. It contains:
     - Album type
-    - Artists
+    - Artist(s)
     - Available markets
     - External URL
-    - id
-    - image URL
+    - Id
+    - Image URL
+    - Many other things
 - __Audio features__ should be a dictionary based off of API endpoint reference for [audio feature objects.](https://developer.spotify.com/documentation/web-api/reference/tracks/get-audio-features/)
-- __Audio analysis__: worry about this object later! :D
+- __Audio analysis__: worry about this object later! (TODO)
 - Follow methods should be split between the playlist and the user objects.
-- Player methods should be given to the user
-- User library methods (top tracks, etc.)
-- Set new token method should be provided in order to address session expiration
 - Failure can happen, return objects should contain status code for the user
 - Error handling: All methods may potentially make backend API calls and possibly throw errors, so this object should be returned on all container method calls. These methods should return an object containing a .contents() method that allows the client to just get the result (list, Album, Track, etc.). However, we should provide an error checking method, .status() to allow the user to perform error handling if they would like.
