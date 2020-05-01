@@ -1,9 +1,8 @@
-# Spotifython
-Python library for interfacing with the Spotify REST api
+This library does not currently support all endpoints provided by Spotify's REST api. You can find below which endpoints are supported, along with which object in our library provides that functionality. To find which methods in particular support that endpoint's functionality, you can read our docs (TODO).
 
-### Spotify REST API endpoints supported by this library
+You can find unsupported endpoints here (TODO).
 
-### Spotifython general object
+### Spotifython top level class
 
 | Method | Endpoint                                        | Description                                                  | Return                |
 |--------|-------------------------------------------------|--------------------------------------------------------------|-----------------------|
@@ -94,11 +93,6 @@ Python library for interfacing with the Spotify REST api
 | `GET`  | `/v1/audio-analysis/{id}`                       | Get Audio Analysis for a Track                               | audio analysis object |
 | `GET`  | `/v1/audio-features/{id}`                       | Get Audio Features for a Track                               | audio features        |
 | `GET`  | `/v1/audio-features`                            | Get Audio Features for Several Tracks                        | audio features        |
-
-### Spotify REST api endpoints __not__ supported by this library
-- Browse
-- Episodes
-- Shows
 ### Notes
 
 - The top level contructor will take in an optional timeout field, which will be
