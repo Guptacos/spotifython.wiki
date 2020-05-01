@@ -1,4 +1,4 @@
-# Welcome to the Spotifython wiki!
+### Welcome to the Spotifython wiki!
 
 This project initially started as our final project for our api design class at CMU. We were tasked with redesigning and implementing an api that we felt was flawed. Our api of choice was (spotipy)[https://github.com/plamere/spotipy].
 
