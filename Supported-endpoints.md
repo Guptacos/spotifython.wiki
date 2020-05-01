@@ -1,6 +1,6 @@
 This library does not currently support all endpoints provided by Spotify's REST api. You can find below which endpoints are supported, along with which object in our library provides that functionality. To find which methods in particular support that endpoint's functionality, you can read our docs (TODO).
 
-You can find unsupported endpoints here (TODO).
+You can find unsupported endpoints [here](https://github.com/Guptacos/spotifython/wiki/Unsupported-endpoints).
 
 ### Spotifython top level class
 
